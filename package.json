@@ -1,0 +1,22 @@
+{
+  "name": "sejong-youth-connect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "세종 청년 커넥트 — 목적형 마이크로 매칭 기반 지역 네트워킹 웹앱 MVP",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0",
+    "@types/node": "^20.14.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0"
+  }
+}

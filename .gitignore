@@ -1,0 +1,15 @@
+/node_modules
+/.next
+/out
+/build
+npm-debug.log*
+.DS_Store
+*.pem
+
+# 런타임 데이터(파일 기반 저장소) — 시드는 코드에 포함되어 자동 생성됨
+/data/db.json
+
+# 환경변수(시크릿: SOLAR_API_KEY 등)
+.env
+.env.local
+.env*.local
